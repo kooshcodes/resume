@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Portfolio — Your Name</title>
+  <meta name="description" content="Simple, responsive portfolio template." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724; /* dark navy */
+      --card:#0b1220;
+      --muted:#9aa4b2;
+      --accent:#7c3aed; /* purple */
+      --glass: rgba(255,255,255,0.04);
+      --radius:14px;
+      --maxw:1000px;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,#081124 0%, #071428 60%);color:#e6eef8}
+    .wrap{max-width:var(--maxw);margin:40px auto;padding:28px;border-radius:18px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));box-shadow:0 8px 30px rgba(2,6,23,0.6);}
+    header{display:flex;align-items:center;gap:20px}
+    .avatar{width:92px;height:92px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#4f46e5);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:28px;color:white}
+    h1{margin:0;font-size:22px}
+    p.lead{margin:6px 0 0;color:var(--muted)}
+    .nav{margin-left:auto;display:flex;gap:12px}
+    .nav a{color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:10px;font-size:14px}
+    .nav a:hover{background:var(--glass);color:#fff}
+
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:22px;margin-top:22px}
+    @media (max-width:880px){.grid{grid-template-columns:1fr;}.nav{display:none}}
+
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:var(--radius);}
+    .about{display:flex;flex-direction:column;gap:12px}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .chip{padding:6px 10px;background:rgba(255,255,255,0.02);border-radius:999px;font-size:13px;color:var(--muted)}
+
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    @media (max-width:600px){.projects{grid-template-columns:1fr}}
+    .proj{display:flex;flex-direction:column;padding:12px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.015), rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,0.02)}
+    .proj img{width:100%;height:120px;object-fit:cover;border-radius:10px;margin-bottom:10px}
+    .proj h3{margin:0;font-size:15px}
+    .proj p{margin:6px 0 0;color:var(--muted);font-size:13px}
+
+    aside .contact{display:flex;flex-direction:column;gap:10px}
+    .meta{display:flex;flex-direction:column;gap:6px}
+    .meta strong{font-size:13px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,var(--accent),#4f46e5);color:white;text-decoration:none;font-weight:600}
+
+    footer{margin-top:18px;text-align:center;color:var(--muted);font-size:13px}
+
+    /* subtle utilities */
+    .muted{color:var(--muted)}
+    .row{display:flex;gap:12px;align-items:center}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="avatar">YK</div>
+      <div>
+        <h1>Your Name — Frontend Engineer &amp; Designer</h1>
+        <p class="lead">I build clean, accessible web experiences. Currently available for freelance &amp; contract work.</p>
+      </div>
+      <nav class="nav">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="grid">
+      <section>
+        <div id="projects" class="card">
+          <h2 style="margin:0 0 12px">Selected Projects</h2>
+          <div class="projects">
+            <article class="proj">
+              <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Project screenshot">
+              <h3>Project One</h3>
+              <p class="muted">A short description of this project. What it does and the tech used (React, Node, CSS).</p>
+            </article>
+
+            <article class="proj">
+              <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Project screenshot">
+              <h3>Project Two</h3>
+              <p class="muted">A short description. Link to repo or live site.</p>
+            </article>
+
+            <article class="proj">
+              <img src="https://images.unsplash.com/photo-1508923567004-3a6b8004f3d1?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Project screenshot">
+              <h3>Project Three</h3>
+              <p class="muted">A short description — e.g. "Performance-focused SPA with SSR".</p>
+            </article>
+
+            <article class="proj">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Project screenshot">
+              <h3>Project Four</h3>
+              <p class="muted">Short blurb. Add links in the project card if you like.</p>
+            </article>
+
+          </div>
+        </div>
+
+        <div id="about" class="card" style="margin-top:14px">
+          <h2 style="margin:0 0 10px">About</h2>
+          <div class="about">
+            <p class="muted">I’m a developer who likes to ship simple, maintainable products. I focus on UX, performance, and clarity. I’ve shipped multiple production apps used by thousands.</p>
+            <div>
+              <h3 style="margin:0 0 8px">Skills</h3>
+              <div class="skills">
+                <span class="chip">HTML</span>
+                <span class="chip">CSS</span>
+                <span class="chip">JavaScript</span>
+                <span class="chip">React</span>
+                <span class="chip">Node.js</span>
+                <span class="chip">TypeScript</span>
+                <span class="chip">Performance</span>
+                <span class="chip">Accessibility</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+      <aside>
+        <div class="card contact" id="contact">
+          <h2 style="margin:0 0 8px">Contact</h2>
+          <div class="meta">
+            <div><strong>Email</strong><div class="muted">you@domain.com</div></div>
+            <div><strong>Location</strong><div class="muted">City, Country</div></div>
+            <div><strong>Available</strong><div class="muted">Open to work / Freelance</div></div>
+          </div>
+          <div style="margin-top:10px">
+            <a class="btn" href="mailto:you@domain.com?subject=Hi%20there">Email me</a>
+          </div>
+
+          <div style="margin-top:12px">
+            <h3 style="margin:0 0 8px">Quick Links</h3>
+            <div class="row">
+              <a class="chip" href="#">GitHub</a>
+              <a class="chip" href="#">LinkedIn</a>
+              <a class="chip" href="#">Resume</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h3 style="margin:0 0 8px">Fun facts</h3>
+          <p class="muted" style="margin:0">Coffee > tea. I enjoy optimizing images and trimming JS payloads.</p>
+        </div>
+      </aside>
+    </section>
+
+    <footer>
+      Built with ❤️ — Your Name • <span class="muted">Last updated: Sept 21, 2025</span>
+    </footer>
+  </main>
+</body>
+</html>
